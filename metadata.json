@@ -1,0 +1,6 @@
+{
+  "name": "Bank Bitachon",
+  "description": "Secure, elegant, and intelligent next-generation digital banking platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
